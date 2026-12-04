@@ -2,18 +2,12 @@
 
 A Project DIVA song-select–style app launcher for Hyprland, built with Quickshell.
 
-Files:
-
-- `shell.qml` — entry point, registers the IPC toggle handler
-- `Launcher.qml` — the panel: search/filter, keyboard handling, the list viewport
-- `LauncherItem.qml` — one row: icon, name, description, slanted green/white bar
 
 ## Dependencies
 
 - **Hyprland** (any recent release — it implements wlr-layer-shell, which this uses)
 - **Quickshell** — on Arch: `paru -S quickshell-git` (or `quickshell` if you want a tagged release)
-- An icon theme (most systems already have one via `hicolor-icon-theme`; install
-  `papirus-icon-theme` or similar if you want nicer icons than the fallback)
+- An icon theme 
 
 ## Install
 
